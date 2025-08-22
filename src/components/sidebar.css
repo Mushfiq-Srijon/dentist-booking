@@ -1,0 +1,55 @@
+.sidebar {
+    background: white;
+    color: gray;
+    border-right: 1px solid lightgray;
+    min-height: 100vh;
+    transition: 0.3s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    text-align: center;
+
+}
+
+.sidebar.open {
+    width: 200px;
+}
+
+.sidebar.collapsed {
+    width: 100px;
+}
+
+.sidebar-header {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+    text-align: left;
+}
+
+.sidebar.collapsed .sidebar-header {
+    text-align: center;
+}
+
+.sidebar-toggle {
+    width: 30px;
+    height: 30px;
+    margin: 10px;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    margin: 15px;
+    padding: 5px;
+    cursor: pointer;
+}
