@@ -1,0 +1,62 @@
+.services-container {
+  background-color: lavender;
+  padding: 20px;
+  flex: 1;
+}
+
+.dropdowns {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.dropdown {
+  padding: 10px;
+  flex: 1;
+}
+
+.calendar-container {
+  width: 100%;
+}
+
+.react-calendar{
+    width: 100%;
+    border: 1px solid lightgray;
+    margin-bottom: 20px;
+}
+
+.times-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.time-button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 1px solid lightgray;
+  background: white;
+  cursor: pointer;
+}
+
+.time-button.selected {
+  border: 2px solid blue;
+  background: lightblue;
+}
+
+.confirm-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.confirm-button {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  
+}
